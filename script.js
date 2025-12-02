@@ -107,7 +107,12 @@ const backgrounds = [
   "./images/to-do-app-background-2.jpg",
   "./images/to-do-app-background-3.jpg",
   "./images/to-do-app-background-4.jpg",
-  "./images/to-do-app-background-5.jpg"
+  "./images/to-do-app-background-5.jpg",
+  "./images/to-do-app-background-6.jpg",
+  "./images/to-do-app-background-7.jpg",
+  "./images/to-do-app-background-8.jpg",
+  "./images/to-do-app-background-9.jpg",
+  "./images/to-do-app-background-10.jpg"
 ];
 
 let bgIndex = 0;
@@ -137,7 +142,7 @@ function changeQuote() {
 }
 
 // Change quote every 12 seconds
-setInterval(changeQuote, 12000);
+setInterval(changeQuote, 86400000);
 
 function changeQuote() {
   const quoteEl = document.getElementById("quote");

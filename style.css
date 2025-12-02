@@ -141,7 +141,7 @@ input:focus {
 }
 
 #quote {
-  transition: opacity 0.8s ease;
+  transition: opacity 0.8s ease-in-out;
 }
 
 .fade-quote {
